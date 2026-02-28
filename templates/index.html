@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Vowel Counter</title>
+        <style>
+            body {
+                font-family: Arial;
+                background-color: #f2f2f2;
+                text-align: center;
+                padding-top: 100px;
+            }
+
+            .container {
+                background: white;
+                width: 400px;
+                margin: auto;
+                padding: 30px;
+                border-radius: 10px;
+                box-shadow: 0px 0px 10px;
+            }
+
+            input {
+                width: 90%;
+                padding: 10px;
+                margin: 10px 0;
+            }
+
+            button { 
+                padding: 10px 20px;
+                background: #2196F3;
+                color: white;
+                border: none;
+                cursor: pointer;
+            }
+
+            button:hover {
+                background: #1976D2;
+            }
+
+            h3 {
+                color: green;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h2>Vowel Counter</h2>
+            <form method="POST">
+                <input type="text" name="text" placeholder="Enter a string" required>
+                <br>
+                <button type="submit">Count Vowels</button>
+            </form>
+
+            {% if text %}
+                <h3>Number of vowels in {{ text }} is: {{ count }}</h3>
+            {% endif %}
+        </div>
+    </body>
+</html>
